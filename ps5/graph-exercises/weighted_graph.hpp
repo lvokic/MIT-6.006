@@ -22,9 +22,18 @@ public:
         adjacency_[static_cast<std::size_t>(from)].push_back({to, weight});
     }
 
+    std::vector<WeightedEdge>& neighbors(int vertex) {
+        check_vertex(vertex);
+        return adjacency_[static_cast<std::size_t>(vertex)];
+    }
+
     const std::vector<WeightedEdge>& neighbors(int vertex) const {
         check_vertex(vertex);
         return adjacency_[static_cast<std::size_t>(vertex)];
+    }
+
+    void add_source() {
+        adjacency_.push_back(std::vector<WeightedEdge>{});
     }
 
 private:
@@ -34,5 +43,6 @@ private:
         }
     }
 
+public:
     std::vector<std::vector<WeightedEdge>> adjacency_;
 };
