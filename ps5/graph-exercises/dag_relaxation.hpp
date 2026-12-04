@@ -61,9 +61,6 @@ inline DAGResult dag_shortest_paths(const WeightedGraph& graph, int source) {
         int entry = order[index];
         int weight; int node;
         const std::vector<WeightedEdge>& neighbors = graph.neighbors(entry);
-        if (neighbors.empty()) {
-            index++; continue;
-        }
         for (auto neighbor : neighbors) {
             weight = neighbor.weight;
             node = neighbor.to;
