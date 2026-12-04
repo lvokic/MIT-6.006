@@ -1,5 +1,6 @@
 #pragma once
 
+#include <algorithm>
 #include <cstddef>
 #include <stdexcept>
 #include <vector>
@@ -30,6 +31,22 @@ public:
     const std::vector<WeightedEdge>& neighbors(int vertex) const {
         check_vertex(vertex);
         return adjacency_[static_cast<std::size_t>(vertex)];
+    }
+
+    void delete_edge(int u, int v) {
+        check_vertex(u);
+        check_vertex(v);
+        auto& neighbors = adjacency_[u];
+        auto iter = std::find_if(
+            neighbors.begin(),
+            neighbors.end(),
+            [v](const WeightedEdge& edge) {
+                return edge.to == v;
+            }
+        );
+        if (iter != neighbors.end()) {
+            neighbors.erase(iter);
+        }
     }
 
     void add_source() {
