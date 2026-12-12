@@ -1,5 +1,7 @@
 # MIT 6.006：2020 春季作业
 
+学习记录见 [STUDY_PROGRESS.md](STUDY_PROGRESS.md)。
+
 资料来自 MIT OpenCourseWare 的 [Assignments](https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/pages/assignments/) 页面。
 
 每个 `ps0`–`ps8` 文件夹包含：
