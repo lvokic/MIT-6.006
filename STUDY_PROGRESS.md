@@ -1,10 +1,11 @@
 # MIT 6.006 学习进度
 
-更新日期：2026-12-12。记录以本次对话和仓库现状为依据；“已有代码”不等同于已完成证明或通过完整测试。
+更新日期：2026-12-15。记录以本次对话和仓库现状为依据；“已有代码”不等同于已完成证明或通过完整测试。
 
 ## 当前进度
 
 - Lecture 15、16、17：已学习；Lecture 16 已回顾。讨论过动态规划状态、依赖 DAG、Floyd–Warshall、表达式括号化和钢琴指法。
+- Lecture 18：已讨论 Rod Cutting 和 Subset Sum；`ps8/work/rod_cutting.hpp` 与 `ps8/work/subset_sum.hpp` 均实现方案恢复，并与小规模穷举结果对照。整节课的学习进度尚未确认。
 - Problem Session 8：四题已讨论。Sunny Studies、Building Blocks 和 Princess Plum 有 C++ 实现；Diffing Data 已讨论状态转移和字符串预处理，仓库中未见对应实现。
 - Recitation 17：Treasureship 和 Wafer Power 已讨论。Wafer Power 有 C++ 实现；Treasureship 的分数转移已写，但方案恢复未完成，函数仍抛出 TODO 异常。
 - Problem Set 7：7-1 至 7-5 均已有实现；7-5 已讨论并通过官方样例。代码与验证情况见下表。
@@ -32,6 +33,6 @@
 ## 下一步建议
 
 1. 按需要整理 PS7 的书面证明，并回顾尚未验证的练习。
-2. 根据课程进度继续学习 Lecture 18。
+2. 继续学习 Lecture 18 的伪多项式时间，区分目标值大小与输入位数。
 
 动态规划建模与题型总结：[动态规划题型与建模笔记](https://chatgpt.com/space/page_1ce5e657b2ac8191b7c4f5ab10063e1f)。
