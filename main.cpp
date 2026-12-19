@@ -4,9 +4,13 @@ template <typename T>
 class TypeDisplay;
 
 template <typename T>
-constexpr T&& forward(std::remove_reference<T>& param) 
-noexcept {
+constexpr T&& forward(std::remove_reference_t<T>& param) noexcept {
     return static_cast<T&&>(param);
+}
+
+template <typename T>
+constexpr std::remove_reference_t<T>&& move(T&& param) noexcept {
+    return static_cast<std::remove_reference_t<T>&&>(param);
 }
 
 int main() {
